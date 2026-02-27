@@ -26,3 +26,7 @@ I love building projects that solve real-world problems and exploring new techno
 [![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 
 🌍 Connect with me on [X](twitter.com/KubomuEdi) to stay updated on my latest projects and tech insights.
+
+### Top Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kubomu&layout=compact&theme=dark)
